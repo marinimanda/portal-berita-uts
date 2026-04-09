@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrendLens - Portal Berita Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TrendLens News</h1>
+        <p>Inspirasi & Informasi Masa Depan</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#berita">Beranda</a></li>
+            <li><a href="#kirim">Kirim Artikel</a></li>
+            <li><a href="#daftar">Daftar Berita</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="berita" class="news-container">
+            
+            <div class="category-group">
+                <h2 class="category-title"> Teknologi & AI</h2>
+                <div class="flex-row">
+                    <article class="card">
+                        <img src="berita1.1.png" alt="AI di Perkantoran">
+                        <h3>AI di Perkantoran</h3>
+                        <p>Otomasi tugas administratif meningkat 40% di tahun 2026.</p>
+                    </article>
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=400&q=80" alt="Siber">
+                        <h3>Keamanan Siber</h3>
+                        <p>Proteksi data berbasis kuantum mulai diuji coba secara global.</p>
+                    </article>
+                    <article class="card">
+                        <img src="berita1.2.webp" alt="Gadget Masa Depan">
+                        <h3>Gadget Masa Depan</h3>
+                        <p>Peluncuran smartphone Ring Pertama Yang Diprediksi Akan Muncul Tahun 2030</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="category-group">
+                <h2 class="category-title"> Ekonomi Digital</h2>
+                <div class="flex-row">
+                    <article class="card">
+                        <img src="berita 2.1.jpg" alt="Pasar Kripto">
+                        <h3>Pasar Kripto Stabil</h3>
+                        <p>Regulasi baru membuat aset digital lebih aman bagi pemula.</p>
+                    </article>
+                    <article class="card">
+                        <img src="berita2.2.jpg" alt="Startup">
+                        <h3>Startup Hijau</h3>
+                        <p>Modal ventura fokus pada teknologi ramah lingkungan.</p>
+                    </article>
+                    <article class="card">
+                        <img src="berita2.3.jpg" alt="E-Commerce">
+                        <h3>E-Commerce </h3>
+                        <p>Belanja virtual menggunakan VR mulai digemari anak muda.</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="category-group">
+                <h2 class="category-title"> Gaya Hidup & Lingkungan</h2>
+                <div class="flex-row">
+                    <article class="card">
+                        <img src="images.jpg" alt="Work life Balance">
+                        <h3>Work-Life Balance</h3>
+                        <p>Tren kerja 4 hari seminggu mulai diterapkan banyak perusahaan.</p>
+                    </article>
+                    <article class="card">
+                        <img src="images2.webp" alt="Diet">
+                        <h3>Diet Berkelanjutan</h3>
+                        <p>Popularitas daging nabati meningkat pesat di kota besar</p>
+                    </article>
+                    <article class="card">
+                        <img src="images3.jpg" alt="Wisata">
+                        <h3>Wisata Ramah Bumi</h3>
+                        <p>Penginapan nol karbon jadi pilihan utama pelancong.</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="category-group">
+                <h2 class="category-title"> Kesehatan Modern</h2>
+                <div class="flex-row">
+                    <article class="card">
+                        <img src="berita4.1.jpg" alt="Vaksin">
+                        <h3>Vaksin Terbaru</h3>
+                        <p>Terobosan vaksin mRNA untuk pencegahan alergi kronis.</p>
+                    </article>
+                    <article class="card">
+                        <img src="berita4.2.jpg" alt="Telemedis">
+                        <h3>Telemedicine AI</h3>
+                        <p>Diagnosis awal kini bisa dilakukan lewat scan mata di ponsel.</p>
+                    </article>
+                    <article class="card">
+                        <img src="berita4.3.webp" alt="Mental">
+                        <h3>Kesehatan Mental</h3>
+                        <p>Aplikasi meditasi berbasis sensor otak mulai populer.</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="category-group">
+                <h2 class="category-title"> Olahraga & Hiburan</h2>
+                <div class="flex-row">
+                    <article class="card">
+                        <img src="berita5.1.jpg" alt="Esports">
+                        <h3>E-Sports Olympics</h3>
+                        <p>Cabang olahraga digital resmi masuk kompetisi dunia.</p>
+                    </article>
+                    <article class="card">
+                        <img src="berita5.2.webp" alt="VAR">
+                        <h3>Teknologi VAR </h3>
+                        <p>Keputusan wasit kini dibantu algoritma real-time presisi tinggi.</p>
+                    </article>
+                    <article class="card">
+                        <img src="berita5.3.jpg">
+                        <h3>Stadion Pintar</h3>
+                        <p>Nonton bola dengan kacamata AR untuk data statistik pemain.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="kirim" class="form-wrapper">
+            <h2>Kirim Artikel Anda</h2>
+            <form id="newsForm">
+                <div class="field">
+                    <label>Nama Penulis</label>
+                    <input type="text" id="author" placeholder="Nama lengkap Anda" required>
+                    <small class="err" id="authorErr"></small>
+                </div>
+                <div class="field">
+                    <label>Email Kontributor</label>
+                    <input type="email" id="email" placeholder="contoh@web.com" required>
+                    <small class="err" id="emailErr"></small>
+                </div>
+                <div class="field">
+                    <label>ID Anggota (Angka Positif)</label>
+                    <input type="number" id="memberId" placeholder="Misal: 12345" required>
+                    <small class="err" id="memberIdErr"></small>
+                </div>
+                <div class="field">
+                    <label>Kategori Berita</label>
+                    <select id="topic">
+                        <option value="Teknologi">Teknologi</option>
+                        <option value="Ekonomi">Ekonomi</option>
+                        <option value="Gaya Hidup">Gaya Hidup</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label>Tipe Konten</label>
+                    <label class="radio-label"><input type="radio" name="type" value="Berita" checked> Berita</label>
+                    <label class="radio-label"><input type="radio" name="type" value="Opini"> Opini</label>
+                </div>
+                <button type="submit">Kirim Sekarang</button>
+            </form>
+        </section>
+
+        <section id="daftar" class="dynamic-section">
+            <h2>Daftar Berita</h2>
+            <div id="dynamicContainer"></div>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;TrendLens - Portal Berita Digital </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
